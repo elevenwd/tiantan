@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**众筑计划 · 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · <img src="docs/images/cobuild/logo.png" width="32" alt="Project CoBuild"> [**众筑计划 · 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -15,6 +15,8 @@
 从第一层坛基到鎏金宝顶，分 21 道工序装好 184 个单元。短片放到斗栱时，可以跳过去亲手装一攒。拼到上层坛面时，还能查一查，模型为什么又抬高了 52 厘米才安柱础。点 **下载离线版** 保存单个 HTML，也可以[从源码导出](docs/SCENE.md#离线祈年殿拼装游戏)。
 
 ## 用 Agent 共建天坛
+
+[![众筑计划 · 一人一件，共筑天坛。由权序科技提供数字版权技术服务支持。](docs/images/cobuild/cover-zh.png)](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)
 
 挑一个构件，让你的编程 Agent 写 Python 模型、调用本机 Blender 打样。你来检查细节，提交源码和样图。
 

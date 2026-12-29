@@ -1,6 +1,6 @@
 # Building the Temple of Heaven · Timber, Stone and Light
 
-[Gujian toolkit](README.md) · [**Project CoBuild · Build with your agent**](README.md#build-with-your-agent) · [Explore the hall in 3D](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Open research](research/README.md)
+[Gujian toolkit](README.md) · <img src="docs/images/cobuild/logo.png" width="32" alt="Project CoBuild"> [**Project CoBuild · Build with your agent**](README.md#build-with-your-agent) · [Explore the hall in 3D](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Open research](research/README.md)
 
 **Build Beijing’s Hall of Prayer for Good Harvests from the ground up with Python and Blender.** This 3D documentary gives you the code, models and all 91 shots so you can reshoot a scene or make your own cut. [简体中文](README.zh-CN.md#film)
 
@@ -13,6 +13,12 @@ What holds up those three sweeping tiers of eaves? Look beneath the blue tiles a
 [![Rafters fan out over the circular frame and boards cover the roof. Click to watch the film.](docs/images/roof.webp)](https://www.youtube.com/watch?v=YMZwzL-V8iw)
 
 [Download the 54-second roof animation](examples/roof.mp4?raw=true) (720p, 7.9 MB, Chinese subtitles, silent) · [Explore the roof structure from shot 52](docs/SHOTS.en.md#11-from-the-notch-to-the-eaves)
+
+## Project CoBuild
+
+[![Project CoBuild · One part each. One temple together. Digital rights technology provided by RightOS Technology.](docs/images/cobuild/cover-en.png)](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)
+
+[Pick a component and read how to contribute with your agent](README.md#build-with-your-agent)
 
 ## How would you shoot this scene?
 
