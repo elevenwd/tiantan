@@ -25,6 +25,8 @@
 
 [营造循环镜头](examples/assembly.mp4)、对应的 WebP 动图和[装配台](docs/explore/index.html)使用本项目自己的模型、程序纹理和新设计的机位。原片衍生的 `gujian/bracket.json.gz` 斗栱数据和三个网页模型沿用原设计署名，按 [项目许可协议](LICENSE-CONTENT.md) 授权。亭子是新设计的练习模型。材质简化、斗栱模板、竖向分层和三色瓦试配用于演示。
 
+[首页拆装对照动图](docs/images/cobuild/assembly-compare.webp)左侧沿用装配镜头的机位与分层动画，以白模线框重新渲染。右侧取自本项目祈年殿九章写实渲染，按建筑部位剪辑。循环从左侧第 250 帧开始。
+
 [Three.js 的许可](docs/explore/THREE.txt)也适用于 OrbitControls 和 GLTFLoader。版权声明保留在 `three.min.js` 中，导出单文件查看器时也会一起写入。用短镜头介绍程序生成场景的呈现方式参考了 [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender)。
 
 ## 拼装游戏与复建短片

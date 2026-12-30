@@ -2,13 +2,19 @@
 
 [English](README.md) · <img src="docs/images/cobuild/logo.png" width="32" alt="Project CoBuild"> [**众筑计划 · 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
-**三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
+**一人一件，合筑天坛。** 从一块柱础、一级石阶开始。用 Python 搭建构件，在 Blender 里检查它与相邻构件的接合。
 
-[![镜头从祈年殿全景进入檐下，拉远看三重屋面逐层拆开，再回到合拢的祈年殿。点击进入三维装配台。](docs/images/assembly.webp)](https://kelaocai.github.io/tiantan/explore/?lang=zh&model=hall&open=80)
+[![祈年殿拆装对照。左侧白模逐层拆开三重屋面，再合拢。右侧写实渲染展示蓝瓦、彩绘和檐下斗栱。点击进入第 250 帧。](docs/images/cobuild/assembly-compare.webp)](https://kelaocai.github.io/tiantan/explore/?lang=zh&frame=250)
 
-[下载 15 秒循环镜头 · 1080p 无声](examples/assembly.mp4?raw=true) · [直接进入第 105 帧](https://kelaocai.github.io/tiantan/explore/?lang=zh&frame=105) · [进殿仰看藻井](https://kelaocai.github.io/tiantan/explore/?lang=zh&view=inside) · [看 11 分钟纪录片](https://www.youtube.com/watch?v=YMZwzL-V8iw)
+**[选一个构件参与 →](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)** · [入门示例 · 棂星门夹杆石 #23](https://github.com/kelaocai/tiantan/issues/23) · [在 3D 中拆看祈年殿](https://kelaocai.github.io/tiantan/explore/?lang=zh&frame=250)
 
-在装配台里点 **看 15 秒短片**，随时暂停。点 **从这一帧进入三维**，就能站在影片的摄影机位置，绕着露出的木构旋转，或点一片瓦查原工程编号。
+先看任务的评论和指派。找到无人认领的构件后，留言写下编号和预计交稿时间，再按[共建指南](#用-agent-共建天坛)提交模型、测试和样图。
+
+### 从屋顶看到一攒斗栱
+
+[到第 105 帧看檐下斗栱](https://kelaocai.github.io/tiantan/explore/?lang=zh&frame=105) · [进殿仰看藻井](https://kelaocai.github.io/tiantan/explore/?lang=zh&view=inside) · [下载原版装配镜头 · 15 秒，1080p 无声](examples/assembly.mp4?raw=true) · [看 11 分钟纪录片](https://www.youtube.com/watch?v=YMZwzL-V8iw)
+
+左侧是祈年殿的白模线框，右侧是同一座建筑的写实渲染。点上图进入左侧的拆解机位，绕到屋檐下，点一片瓦就能查到它在工程里的编号。
 
 **[动手拼一座祈年殿](https://kelaocai.github.io/tiantan/assemble/?lang=zh)** · [看 24 秒光绪复建短片](https://kelaocai.github.io/tiantan/assemble/?lang=zh&watch=1)
 
@@ -26,20 +32,20 @@
 >
 > 我们计划用 Git 提交和各版本的采用清单记录谁贡献了什么，并在发布文件中用 C2PA 标注贡献来源。**认领前请考虑自己的时间和算力投入。**分成资格、计算方式、比例和结算周期尚未确定，认领任务或合并 PR 均不保证获得报酬。现行[项目许可](LICENSE)保持不变。
 
-| 难度 | 构件 | 认领任务 |
+| 难度 | 构件 | 任务详情 |
 |---|---|---|
+| 入门 | 圜丘棂星门柱脚夹杆石 | [L01 · #23](https://github.com/kelaocai/tiantan/issues/23) |
 | 入门 | 祈年门南侧石阶 | [G01 · #20](https://github.com/kelaocai/tiantan/issues/20) |
 | 入门 | 祈年门柱础与柱身下段 | [G02 · #21](https://github.com/kelaocai/tiantan/issues/21) |
-| 入门 | 圜丘棂星门柱脚夹杆石 | [L01 · #23](https://github.com/kelaocai/tiantan/issues/23) |
 | 中等 | 祈年门东端边间门窗扇件 | [G03 · #22](https://github.com/kelaocai/tiantan/issues/22) |
 | 进阶 | 丹陛桥东侧券洞拱圈 | [D01 · #24](https://github.com/kelaocai/tiantan/issues/24) |
 
-**[查看全部开放任务](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)**。先看 Issue 的评论和指派情况。无人认领时，留言「我认领 G01，预计周五交首版」，换成自己的编号和时间即可。先留言先认领，无需等待指派。
+**[查看全部开放任务](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)**。先看 Issue 的评论和指派情况。无人认领时，留言「我认领 L01，预计周五交首版」，换成自己的编号和时间即可。先留言先认领，无需等待指派。
 
 **复制给你的 Agent**，把第一行换成你认领的 Issue 链接。
 
 ```text
-https://github.com/kelaocai/tiantan/issues/20
+https://github.com/kelaocai/tiantan/issues/23
 读取这条 Issue 和仓库贡献指南，按指定版本新建分支，只做这一件构件。
 编写参数化模型和测试，用本机 Blender 打样，查看线框、白模和材质图并修正。
 列出尺寸依据、推定项、复现命令和未通过的检查。准备 PR 草稿，等我审核后再发布。

@@ -25,6 +25,8 @@ Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-famili
 
 The [assembly loop](examples/assembly.mp4), its WebP preview and the [viewer](docs/explore/index.html) use the project's own geometry, procedural textures and new camera work. The film-derived bracket asset in `gujian/bracket.json.gz` and the three web models are covered by [Project license](LICENSE-CONTENT.en.md). They retain the original design credit. The pavilion is a new design exercise. The simplified finishes, bracket recipes, vertical separation and three-colour study are teaching aids.
 
+The [homepage comparison](docs/images/cobuild/assembly-compare.webp) pairs a new wireframe render of the assembly shot on the left with footage from the project’s nine-chapter CG film on the right. The two views follow the same architectural features from different camera positions. The loop opens at frame 250 of the assembly shot.
+
 The pinned [Three.js licence](docs/explore/THREE.txt) also applies to OrbitControls and GLTFLoader. Its copyright notice is embedded in `three.min.js` and travels with each standalone HTML viewer. The [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender) project informed the presentation of a procedural scene through a short camera move.
 
 ## Assembly game and reconstruction film
