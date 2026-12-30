@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · <img src="docs/images/cobuild/logo.png" width="32" alt="Project CoBuild"> [**Project CoBuild · Pick a task**](#build-with-your-agent) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/cobuild/logo-dark.svg"><img src="docs/images/cobuild/logo.png" width="32" alt="Project CoBuild"></picture> [**Project CoBuild · Pick a task**](#build-with-your-agent) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **Build the Temple of Heaven, one part at a time.** Start with a column base or a stone step. Model it in Python and check how it fits its neighbors in Blender.
 
